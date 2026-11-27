@@ -7,7 +7,7 @@ nexus in India: a scoping review with evidence mapping and policy-coherence anal
 
 | Path | Content |
 |---|---|
-| `data/Supplementary_Data_File_S1.xlsx` | All record-level datasets (nine sheets): unique records, gate exclusions with reasons, exclusion-audit sample, targeted re-screen, eligibility decisions with reasons, charted evidence map (934 records), charting-validation sample, three-domain records with full-text check, policy-coherence ratings with extracted provisions. A README sheet describes each sheet. |
+| `data/Data_File_S1.xlsx` | Data File S1: all record-level datasets (nine sheets): unique records, gate exclusions with reasons, exclusion-audit sample, targeted re-screen, eligibility decisions with reasons, charted evidence map (934 records), charting-validation sample, three-domain records with full-text check, policy-coherence ratings with extracted provisions. A README sheet describes each sheet. |
 | `code/` | Python scripts for the search, screening, charting, validation, tables and figures. |
 
 ## Order of execution
