@@ -314,8 +314,8 @@ def figure4():
     g1, g2 = (X[1] + X[0] + W) / 2, (X[3] + X[2] + W) / 2
     arrow(ax, (g1, 3.66), (g1, 2.89), **gap)
     arrow(ax, (g2, 3.66), (g2, 2.89), **gap)
-    for x, y, t, ha in [(g1 + 0.12, 3.28, "no shared AMR–nutrition indicator", "left"),
-                        (g2 - 0.12, 3.28, "no nutrition action in NAP-AMR 2.0", "right")]:
+    for x, y, t, ha in [(g1 + 0.12, 3.28, "no shared AMR–nutrition\nindicator", "left"),
+                        (g2 - 0.12, 3.28, "no nutrition action in\nthe AMR instruments", "right")]:
         ax.text(x, y, t, fontsize=6.5, color="#b3222d", va="center", ha=ha)
     ax.plot([], [], color=INK, lw=1.3, label="provision linking sectors")
     ax.plot([], [], color=ARM["za"], lw=1.3, ls=(0, (2, 2)), label="planned integration")
