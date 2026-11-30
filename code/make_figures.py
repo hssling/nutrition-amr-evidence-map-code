@@ -309,11 +309,14 @@ def figure4():
     arrow(ax, (1.15, 5.45), (1.15, 0.95), lw=1.1, rad=0.07)
     arrow(ax, (c[2], 5.21), (c[2], 4.44), lw=1.3, ls=(0, (2, 2)), color=ARM["za"])
     gap = dict(color="#b3222d", lw=1.5, ls=(0, (3.5, 2.2)), style="-|>")
-    arrow(ax, (c[1], 3.66), (c[1], 2.89), **gap)
-    arrow(ax, (c[3], 3.66), (c[3], 2.89), **gap)
-    for x, y, t in [(c[1] + 0.12, 3.28, "no shared indicator or\nstakeholder with nutrition"),
-                    (c[3] - 0.12, 3.28, "MWCD not among NAP-AMR\n2.0 stakeholder ministries")]:
-        ax.text(x, y, t, fontsize=6.5, color="#b3222d", va="center", ha="right" if "MWCD" in t else "left")
+    # Coherence gaps run between the AMR lanes and the nutrition lane as a whole, so the connectors
+    # sit in the gutters between columns rather than starting from any one instrument's box.
+    g1, g2 = (X[1] + X[0] + W) / 2, (X[3] + X[2] + W) / 2
+    arrow(ax, (g1, 3.66), (g1, 2.89), **gap)
+    arrow(ax, (g2, 3.66), (g2, 2.89), **gap)
+    for x, y, t, ha in [(g1 + 0.12, 3.28, "no shared AMR–nutrition indicator", "left"),
+                        (g2 - 0.12, 3.28, "no nutrition action in NAP-AMR 2.0", "right")]:
+        ax.text(x, y, t, fontsize=6.5, color="#b3222d", va="center", ha=ha)
     ax.plot([], [], color=INK, lw=1.3, label="provision linking sectors")
     ax.plot([], [], color=ARM["za"], lw=1.3, ls=(0, (2, 2)), label="planned integration")
     ax.plot([], [], color="#b3222d", lw=1.5, ls=(0, (3.5, 2.2)), label="coherence gap")
